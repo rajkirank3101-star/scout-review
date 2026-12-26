@@ -1,0 +1,19 @@
+# Deny new files by default; every addition requires explicit review.
+*
+!/.gitignore
+!/README.md
+!/AGENTS.md
+!/package.json
+!/SOURCE-MANIFEST.json
+!/src/
+!/lab/
+!/scripts/
+!/src/eligibility.js
+!/src/fit.js
+!/src/research.js
+!/src/prospecting.js
+!/lab/fixtures.mjs
+!/lab/review.mjs
+!/lab/geographic-fallback.mjs
+!/lab/geographic-fallback.test.mjs
+!/scripts/check-scout-eligibility.mjs

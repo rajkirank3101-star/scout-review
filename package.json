@@ -1,0 +1,8 @@
+{
+  "name": "scout-synthetic-review",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test scripts/check-scout-eligibility.mjs lab/geographic-fallback.test.mjs"
+  }
+}
